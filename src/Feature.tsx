@@ -87,8 +87,7 @@ function Body({ room, config }: { room: YRoom; config: MeshConfig }) {
 
   useEffect(() => {
     if (ph.phase !== "meld" || !pairA || !pairB) return;
-    if (aWord && bWord)
-      transitionRef.current("reveal", { from: "meld" });
+    if (aWord && bWord) transitionRef.current("reveal", { from: "meld" });
   }, [ph.phase, subMap, pairA, pairB, aWord, bWord]);
 
   const matched =
